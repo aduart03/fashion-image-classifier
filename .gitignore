@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+ienv/
+venv/
+
+# Logs / outputs
+logs/
+
+# Data (if large)
+*.csv
+*.h5
+*.pt
+*.pth
+
+# Documents / reports
+*.pdf
+*.docx
+*.pptx
+*.xlsx
